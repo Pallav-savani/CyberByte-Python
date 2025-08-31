@@ -1,0 +1,34 @@
+<div class="nav-bar">
+    <div class="container">
+        <nav class="navbar navbar-light navbar-expand-lg py-4">
+            <a href="index.html" class="navbar-brand">
+                <h1 class="text-primary fw-bold mb-0">Cyber<span class="text-dark">Byte</span> </h1>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                <span class="fa fa-bars text-primary"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav mx-auto">
+                    <a href="{{url_for('home')}}" class="nav-item nav-link">Home</a>
+                    <a href="{{url_for('main')}}" class="nav-item nav-link">Products</a>
+                    <a href="#help-center" class="nav-item nav-link">Help Center</a>
+                    <a href="{{ url_for('view_cart') }}" class="nav-item nav-link dot">
+                        Cart<i class="fas fa-shopping-cart cart-icon"></i>
+                        <span class="cart-number">{{ total_cart_items }}</span>
+                    </a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                            <i class="fas fa-user user-icon"></i>
+                        </a>
+                        <div class="dropdown-menu bg-light">
+                            <a href="{{url_for('login')}}" class="dropdown-item">Login</a>
+                            <a href="{{url_for('signup')}}" class="dropdown-item">Register</a>
+                            <a href="{{url_for('profile')}}" class="dropdown-item">Profile</a>
+                        </div>
+                    </div>
+                    <a href="{{url_for('aboutUs')}}" class="nav-item nav-link">About Us</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+</div>

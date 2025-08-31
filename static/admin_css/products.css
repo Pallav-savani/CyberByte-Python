@@ -1,0 +1,115 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e6fffa;
+    margin: 0;
+}
+
+header {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    background: linear-gradient(145deg, #2e7d32, #004d40);
+}
+
+/* Custom styles for the table and scrollbar */
+.table-responsive {
+    max-height: 500px; /* Adjust the height as needed */
+    overflow-y: auto; /* Vertical scrollbar */
+    overflow-x: auto; /* Horizontal scrollbar */
+    margin-bottom: 100px; /* Space between the table and footer */
+    white-space: nowrap; /* Prevents text from wrapping in cells, making columns scrollable */
+}
+
+
+/* Table header styling */
+.table thead th {
+    background: linear-gradient(145deg, #2e7d32, #004d40);
+    color: white; /* White text for header */
+}
+
+/* Custom scrollbar styles */
+.table-responsive::-webkit-scrollbar {
+    background: linear-gradient(145deg, #2e7d32, #004d40);
+    height: 5px; /* Height of the horizontal scrollbar */
+    width: 5px; /* Width of the vertical scrollbar */
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+    background: linear-gradient(145deg, #03a10b, #005244);
+    background-color: #6c757d; /* Color of the scrollbar thumb */
+    border-radius: 3px; /* Rounded corners for the scrollbar thumb */
+}
+
+.table-responsive::-webkit-scrollbar-track {
+    background-color: #f8f9fa; /* Color of the scrollbar track */
+}
+
+.navbar {
+    padding: 0.5rem 1rem; /* Adjust padding for the navbar */
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand {
+    font-size: 2rem; /* Brand text size */
+    font-weight: bold; /* Make brand text bold */
+    margin-right: auto; /* Pushes the brand to the left */
+    color: #fff; /* White color for brand */
+}
+
+.nav-link {
+    font-size: 1.2rem; /* Link size */
+    transition: color 0.3s, transform 0.3s; /* Add transform transition */
+    color: #cfd8dc; /* Light gray color for links */
+}
+
+.nav-link:hover {
+    color: #ffdd57; /* A diamond-like golden color on hover */
+}
+
+.upload_img{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+/* Footer Styles */
+footer {
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    background: linear-gradient(145deg, #1b5e20, #2e7d32); /* Darker emerald gradient for footer */
+    color: #ffffff; /* Ensure footer text is white */
+    padding: 10px 0; /* Padding for the footer */
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.3);
+    font-size: 0.9rem; /* Standard font size for footer */
+}
+footer p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0 !important;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.5rem; /* Smaller brand size for mobile */
+    }
+
+    .nav-link {
+        font-size: 1rem; /* Smaller link size for mobile */
+    }
+
+    .navbar-collapse {
+        width: 100%; /* Ensure navbar links stack in one line for mobile */
+    }
+
+    .table-responsive{
+        max-height: 460px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl {
+        max-width: 1340px;
+    }
+}

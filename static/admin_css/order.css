@@ -1,0 +1,147 @@
+/* Global Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e6fffa; /* Soft light green background for a refreshing feel */
+    margin: 0; /* Remove default margin */
+}
+
+/* Header and Navbar Styles */
+header {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); /* Stronger shadow for elegance */
+    background: linear-gradient(145deg, #2e7d32, #004d40); /* Emerald green gradient for header */
+}
+
+.navbar {
+    padding: 0.5rem 1rem; /* Adjust padding for the navbar */
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand {
+    font-size: 2rem; /* Brand text size */
+    font-weight: bold; /* Make brand text bold */
+    margin-right: auto; /* Pushes the brand to the left */
+    color: #fff; /* White color for brand */
+}
+
+.nav-link {
+    font-size: 1.2rem; /* Link size */
+    transition: color 0.3s, transform 0.3s; /* Add transform transition */
+    color: #cfd8dc; /* Light gray color for links */
+}
+
+.nav-link:hover {
+    color: #ffdd57; /* A diamond-like golden color on hover */
+}
+
+/* Table Styles */
+table {
+    width: 100%; /* Full width */
+    border-collapse: collapse; /* Merge borders */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2); /* Table shadow for depth */
+}
+
+/* Table Header Styles */
+thead {
+    background-color: #004d40; /* Or use the gradient */
+    /* background: linear-gradient(145deg, #2e7d32, #004d40); */
+    color: #ffffff; /* White text for header */
+}
+
+/* Remaining Table Styles */
+th, td {
+    padding: 12px; /* Padding for cells */
+    text-align: left; /* Align text to the left */
+    border-bottom: 1px solid #ddd; /* Light border between rows */
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8f9fa; /* Light gray for even rows */
+}
+
+tbody tr:hover {
+    background-color: rgba(255, 221, 87, 0.2); /* Light golden on hover */
+}
+
+/* Scrollable Table Styles */
+.scrollable-table {
+    max-height: 500px;
+    overflow-y: auto;
+    overflow-x: auto;
+    border: 1px solid #ccc;
+    background-color: white;
+    margin-bottom: 100px;
+}
+
+/* Scrollbar Styles (Styled to match header) */
+.scrollable-table::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+.scrollable-table::-webkit-scrollbar-thumb {
+    background: linear-gradient(145deg, #03a10b, #005244);
+    background-color: #6c757d;
+    border-radius: 3px;
+}
+
+.scrollable-table::-webkit-scrollbar-thumb:hover {
+    background: #ffdd57; /* Change color on hover to golden */
+}
+
+/* Footer Styles */
+footer {
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    background: linear-gradient(145deg, #1b5e20, #2e7d32); /* Darker emerald gradient for footer */
+    color: #ffffff; /* Ensure footer text is white */
+    padding: 10px 0; /* Padding for the footer */
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.3);
+    font-size: 0.9rem; /* Standard font size for footer */
+}
+footer p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0 !important;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.5rem; /* Smaller brand size for mobile */
+    }
+
+    .nav-link {
+        font-size: 1rem; /* Smaller link size for mobile */
+    }
+    
+    .navbar-collapse {
+        width: 100%; /* Ensure navbar links stack in one line for mobile */
+    }
+    .form-inline{
+        row-gap: 20px;
+    }
+}
+
+@media screen and (min-width:768px) {
+    .form-control{
+        width: 50% !important;
+    }
+}
+
+@media screen and (min-width:992px){
+    .form-control{
+        width: 50% !important;
+    }
+}
+
+@media screen and (min-width: 1200px){
+    .container, .container-lg, .container-md, .container-sm, .container-xl {
+        max-width: 1340px;
+    }
+    .form-control{
+        width: 75% !important;
+    }
+}

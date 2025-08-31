@@ -1,0 +1,212 @@
+/* Global Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e6fffa; /* Soft light green background for a refreshing feel */
+    margin: 0; /* Remove default margin */
+    min-height: 100vh; /* Ensure the body takes full height */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header and Navbar Styles */
+header {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); /* Stronger shadow for elegance */
+    background: linear-gradient(145deg, #2e7d32, #004d40); /* Emerald green gradient for header */
+}
+
+.navbar {
+    padding: 0.5rem 1rem; /* Adjust padding for the navbar */
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand {
+    font-size: 2rem; /* Brand text size */
+    font-weight: bold; /* Make brand text bold */
+    margin-right: auto; /* Pushes the brand to the left */
+    color: #fff; /* White color for brand */
+}
+.nav-item{
+    padding: 10px 10px;
+}
+.nav-link {
+    font-size: 1.2rem; /* Link size */
+    transition: color 0.3s, transform 0.3s; /* Add transform transition */
+    color: #cfd8dc; /* Light gray color for links */
+    padding: 0 !important;
+}
+
+.nav-link:hover {
+    color: #ffdd57; /* A diamond-like golden color on hover */
+}
+
+/* Card Styles */
+.row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card {
+    border-radius: 15px;
+    background: linear-gradient(145deg, #1b5e20, #388e3c); /* Dark emerald green gradient */
+    color: #fff; /* White text for cards */
+    position: relative;
+    overflow: hidden; /* For the shine effect */
+    height: 250px; /* Increased height for better spacing */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Center content vertically */
+    align-items: center; /* Center content horizontally */
+    text-align: center;
+    padding: 20px;
+    margin: 15px 0;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.card:hover {
+    transform: translateY(-10px) rotateX(5deg) rotateY(-5deg); /* 3D tilt */
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Adjust Card Icon Styles */
+.card-icon {
+    font-size: 3rem; /* Slightly larger for better visibility */
+    margin-bottom: 15px; /* More space below icon */
+    color: #fff; /* White color for icon */
+}
+
+/* Card Title Styles */
+.card-title {
+    font-size: 2rem; /* Increased title size for prominence */
+    font-weight: bold;
+    color: #ffdd57; /* Diamond-like gold color for titles */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    margin: 10px 0; /* Space above and below title */
+}
+
+/* Card Text Styles */
+.card-text {
+    font-size: 1.5rem; /* Increased count size for visibility */
+    font-weight: 600; /* Slightly bolder for emphasis */
+    color: #cfd8dc; /* Light gray text for contrast */
+    margin: 0; /* Remove margin to reduce spacing */
+}
+
+/* 3D and Glossy Hover Effect */
+.card::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0));
+    transform: rotate(25deg);
+    transition: opacity 0.5s;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.card:hover::before {
+    animation: shine 1s ease forwards; /* Trigger the shine animation on hover */
+}
+
+/* Keyframes for Shine Animation */
+@keyframes shine {
+    0% {
+        opacity: 0;
+        transform: translateX(-100%) translateY(-100%) rotate(25deg);
+    }
+    50% {
+        opacity: 1;
+        transform: translateX(0) translateY(0) rotate(25deg);
+    }
+    100% {
+        opacity: 0;
+        transform: translateX(100%) translateY(100%) rotate(25deg);
+    }
+}
+
+/* Footer Styles */
+footer {
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    background: linear-gradient(145deg, #1b5e20, #2e7d32); /* Darker emerald gradient for footer */
+    color: #ffffff; /* Ensure footer text is white */
+    padding: 10px 0; /* Padding for the footer */
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.3);
+    font-size: 0.9rem; /* Standard font size for footer */
+}
+footer p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0 !important;
+}
+
+/* Container Flexbox Adjustment */
+.main-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Center cards horizontally */
+    align-items: center; /* Center cards vertically */
+    min-height: 80vh; /* Ensure the container takes up at least 80% of the viewport height */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.5rem; /* Smaller brand size for mobile */
+    }
+    .nav-item{
+        padding: 10px 0;
+    }
+    .nav-link {
+        font-size: 1.1rem; /* Smaller link size for mobile */
+    }
+
+    .card {
+        width: 100%; /* Cards should take full width on mobile */
+        height: auto; /* Allow cards to adjust height for mobile */
+    }
+    
+    .card-title {
+        font-size: 1.5rem; /* Smaller title size for mobile */
+    }
+
+    .card-text {
+        font-size: 1.5rem; /* Smaller count size for mobile */
+        font-weight: 600 !important;    
+    }
+
+    .card-icon {
+        font-size: 2.5rem; /* Adjust icon size for mobile */
+    }
+
+    .card:hover {
+        transform: none; /* Disable hover effect on mobile */
+    }
+
+    .navbar-collapse {
+        width: 100%; /* Ensure navbar links stack in one line for mobile */
+    }
+
+    .col-md-3:nth-child(3){
+        margin-bottom: 4rem !important;
+    }
+}
+
+@media screen and (min-width: 768px){
+    .col-md-3 {
+        flex: 0 0 50%;
+        max-width: 50% !important;
+    }
+}
+
+@media screen and (min-width:992px){
+    .col-md-3{
+        max-width: 33.33% !important;
+    }
+}

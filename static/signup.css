@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+  font-family: 'Jost', sans-serif !important;
+}
+body{
+  width: 100%;
+  height: 100vh;
+  background: #FFf;
+  color: #000;
+}
+
+.wrapper {
+  display:flex;
+  justify-content:center;
+  align-items: center;
+  height:100vh;
+  width:100%;
+  background-color: rgba(0,0,0,0.067);
+  backdrop-filter: blur(36px);
+}
+.big-dot{
+  position: absolute;
+  z-index: -10;
+  top: -50%;
+  left: -20%;
+  width: 1000px;
+  height: 1000px;
+  background: #ff9946;
+  border-radius: 50%;
+}
+.small-dot{
+  position: absolute;
+  z-index: -10;
+  bottom: -30%;
+  left: 60%;
+  width: 700px;
+  height: 700px;
+  background: #ff9946;
+  border-radius: 50%;
+}
+.big-dot1{
+  position: absolute;
+  z-index: -10;
+  top: 5%;
+  left: 78%;
+  width: 150px;
+  height: 150px;
+  background: #ff9946;
+  border-radius: 50%;
+}
+.small-dot1{
+  position: absolute;
+  z-index: -10;
+  bottom: 3%;
+  left: 40%;
+  width: 70px;
+  height: 70px;
+  background: #ff9946;
+  border-radius: 50%;
+}
+
+/* Flash Messages */
+.login-f-m-con{
+  z-index: 9999;
+  position: absolute;
+  width: 100%;
+  top: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.login-flash-m{
+  width: 50%;
+  text-align: center;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: .758rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.login-flash-m.success {
+  color: #0f5146;
+  background: #d1e7dd;
+  border: 1px solid #badbcc;
+}
+.login-flash-m.danger {
+  color: #510f0f;
+  background: #e7d1d1;
+  border: 1px solid #dbbaba;
+}
+.login-flash-m.info {
+  color: #664d03;
+  background: #fff3cd;
+  border: 1px solid #ffecb5;
+}
+
+/* You can add more categories if needed */
+
+.login-box {
+  position: relative;
+  width: 400px;
+  height: 450px;
+  background: #FFFCF8;
+  border-radius: 17px;
+  border: 2px solid #664d03;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(8px);
+}
+.login-box h2{
+  color: #ff9946;
+  text-align: center;
+  font-weight: 500;
+  font-size: 2.5rem;
+}
+.login-box .check{
+  text-decoration: none;
+  color: #000;
+  width: 100%;
+  height: 40px;
+  padding-bottom: 20px;
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  padding-left: 10px;
+}
+.check input{
+  width: 14px;
+  height: 14px;
+}
+.check label{
+  cursor: pointer;
+  font-size: 18px;
+  transition: .3s ease;
+}
+.check label:hover{
+  text-decoration: underline;
+}
+
+.input-box {
+  position:relative;
+  width:310px;
+  margin:30px 0;
+  border-bottom:1px solid #fff;
+}
+.input-box label {
+  position:absolute;
+  top:50%;
+  left: 10px;
+  transform:translateY(-50%);
+  font-size: 1.2rem;
+  color:#00040d;
+  pointer-events:none;
+  transition:.5s;
+}
+.input-box input:focus  ~ label,
+.input-box input:valid  ~ label {
+  top:-14px;
+}
+.input-box input {
+  width:100%;
+  height:50px;
+  background:transparent;
+  border:none;
+  outline:none;
+  font-size: 1.3rem;
+  background: #ccc;
+  border-radius: .375rem;
+  color:#000;
+  padding:0 35px 0 10px;
+}
+.input-box .icon {
+  position:absolute;
+  right:8px;
+  top:50%;
+  color: #00040d;
+  transform: translateY(-50%);
+}
+.remember-forgot {
+  margin: 15px 0 15px;
+  font-size: 1.2rem;
+  color:#fff;
+  display:flex;
+  justify-content:space-between;
+  align-items: center;
+  flex-direction: row;
+  row-gap: 10px;
+}
+.remember-forgot label input {
+  margin-right:3px;
+}
+.remember-forgot a {
+  color:#fff;
+  text-decoration:none;
+}
+.remember-forgot a:hover {
+  text-decoration:underline;
+}
+button {
+  width:100%;
+  height:40px;
+  background-color:#00040d;
+  border:none;
+  border-radius:40px;
+  cursor: pointer;
+  font-size: 1.3rem;
+  color: #FFFCF8;
+  font-weight:500;
+  transition: .3s ease;
+}
+button:hover{
+  background: #f7a868;
+  border: 2px solid #ff7300;
+  color: #000;
+  font-weight: 500;
+}
+.link {
+  font-size:1.2rem;
+  color:#000;
+  text-align:center;
+  margin:25px 0 10px;
+  font-weight: 400;
+}
+.link a {
+  color:#2177f8;
+  text-decoration: underline;
+  font-weight:600;
+}
+.link a:hover {
+  text-decoration:underline;
+}
+
+body {
+  overflow: hidden; /* Prevent scrolling while loading */
+}
+
+
+@media (max-width:560px) {
+  .big-dot,
+  .big-dot1,
+  .small-dot,
+  .small-dot1{
+    display: none;
+  }
+
+  .loader-content {
+    width: 94%;
+    height: max-content;
+  }
+  .login-box {
+    width:100%;
+    height:100vh;
+    border:none;
+    border-radius:0;
+  }
+  .input-box {
+    width:310px;
+  }
+
+  .login-flash-m{
+    width: 94%;
+  }
+}
+
+@media screen and (min-width:560px){
+  .big-dot,
+  .big-dot1,
+  .small-dot,
+  .small-dot1{
+    display: none;
+  }
+}
+
+@media screen and (min-width:768px) {
+  .big-dot,
+  .big-dot1,
+  .small-dot,
+  .small-dot1{
+    display: block;
+  }
+  .big-dot{
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 250px;
+  }
+  .small-dot{
+    width: 200px;
+    height: 200px;
+    bottom: 0;
+    left: 70%;
+  }
+
+}
+
+@media screen and (min-width:992px) {
+  .big-dot{
+    top: 4%;
+    left: 6%;
+    width: 400px;
+    height: 400px;
+  }
+  .small-dot{
+    width: 300px;
+    height: 300px;
+    bottom: 0;
+    left: 70%;
+  }
+  .small-dot1{
+    width: 100px;
+    height: 100px;
+  }
+}

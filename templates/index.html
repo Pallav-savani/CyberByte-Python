@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>CybreByte</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+    <link rel="shortcut icon" href="../static/images/cyberbyte.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playball&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="/static/lib/animate/animate.min.css" rel="stylesheet">
+    <link href="/static/lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+    <link href="/static/lib/owlcarousel/owl.carousel.min.css" rel="stylesheet">
+
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="/static/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div id="spinner" class="show w-100 vh-100 bg-white position-fixed translate-middle top-50 start-50  d-flex align-items-center justify-content-center">
+    <div class="spinner-grow text-primary" role="status"></div>
+</div>
+
+{% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+        <div class="alert-container">
+            <div class="alert alert-{{ messages[-1][0] }}">
+                {{ messages[-1][1] }}
+            </div>
+        </div>
+    {% endif %}
+{% endwith %}
+
+{% include "header.html" %}
+
+        <div class="container-fluid bg-light py-6 my-6 mt-0">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-7 col-md-12">
+                        <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-4 animated bounceInDown">Welcome to cyberbyte</small>
+                        <h1 class="display-1 mb-4 animated bounceInDown">Cyber<span class="text-primary">Byte </span>purchase Your Dream items</h1>
+                        <a href="{{url_for('main')}}" class="btn btn-primary border-0 rounded-pill py-3 px-4 px-md-5 me-4 animated bounceInLeft">Shop Now</a>
+                    </div>
+                    <div class="col-lg-5 col-md-12">
+                        <img src="/static/image/header.jpg" class="img-fluid rounded animated zoomIn" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Satrt -->
+        <div class="container-fluid py-6">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-5 wow bounceInUp" data-wow-delay="0.1s">
+                        <img src="/static/image/about.jpg" class="img-fluid rounded" alt="">
+                    </div>
+                    <div class="col-lg-7 wow bounceInUp" data-wow-delay="0.3s">
+                        <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-3">About Us</small>
+                        <h1 class="display-5 mb-4">Trusted By 200 + satisfied clients</h1>
+                        <p class="mb-4">An electronics store is a hub for the latest gadgets, from smartphones to smart home devices, offering tech solutions for every need. It blends innovation, variety, and expert service in one place.</p>
+                        <div class="row g-4 text-dark mb-5">
+                            <div class="col-sm-6">
+                                <i class="fas fa-share text-primary me-2"></i>Normal and Fast Delivery Available
+                            </div>
+                            <div class="col-sm-6">
+                                <i class="fas fa-share text-primary me-2"></i>24/7 Customer Support
+                            </div>
+                            <div class="col-sm-6">
+                                <i class="fas fa-share text-primary me-2"></i>Easy Customization Options
+                            </div>
+                            <div class="col-sm-6">
+                                <i class="fas fa-share text-primary me-2"></i>Best Deals for every items
+                            </div>
+                        </div>
+                        <a href="{{url_for('aboutUs')}}" class="btn btn-primary py-3 px-5 rounded-pill">About Us<i class="fas fa-arrow-right ps-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- About End -->
+
+        <!-- Service Start -->
+        <div class="container-fluid service py-6">
+            <div class="container">
+                <div class="text-center wow bounceInUp" data-wow-delay="0.1s">
+                    <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-3">Our best sells</small>
+                    <h1 class="display-5 mb-5">PRODUCTS</h1>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6 col-sm-12 wow bounceInUp" data-wow-delay="0.1s">
+                        <div class="bg-light rounded service-item">
+                            <div class="service-content d-flex align-items-center justify-content-center p-4">
+                                <div class="service-content-icon text-center">
+                                    <i class="fas fa-laptop fa-7x text-primary mb-4"></i>
+                                    <h4 class="mb-3">Laptop</h4>
+                                    <p class="mb-4">A laptop is a portable personal computer with a built-in screen, keyboard, and battery, designed for mobile use.</p>
+                                    <a href="{{url_for('main')}}" class="btn btn-primary px-4 py-2 rounded-pill">Get all Products</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 wow bounceInUp" data-wow-delay="0.3s">
+                        <div class="bg-light rounded service-item">
+                            <div class="service-content d-flex align-items-center justify-content-center p-4">
+                                <div class="service-content-icon text-center">
+                                    <i class="fas fa-mobile fa-7x text-primary mb-4"></i>
+                                    <h4 class="mb-3">Mobile</h4>
+                                    <p class="mb-4">A mobile phone is a portable device used for communication, internet access, and a variety of multimedia functions.</p>
+                                    <a href="{{url_for('main')}}" class="btn btn-primary px-4 py-2 rounded-pill">Get all Products</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 wow bounceInUp" data-wow-delay="0.5s">
+                        <div class="bg-light rounded service-item">
+                            <div class="service-content d-flex align-items-center justify-content-center p-4">
+                                <div class="service-content-icon text-center">
+                                    <i class="fas fa-tablet fa-7x text-primary mb-4"></i>
+                                    <h4 class="mb-3">Tablet</h4>
+                                    <p class="mb-4">A tablet is a portable touchscreen device that combines the features of a smartphone and a laptop, used for browsing.</p>
+                                    <a href="{{url_for('main')}}" class="btn btn-primary px-4 py-2 rounded-pill">Get all Products</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 wow bounceInUp" data-wow-delay="0.7s">
+                        <div class="bg-light rounded service-item">
+                            <div class="service-content d-flex align-items-center justify-content-center p-4">
+                                <div class="service-content-icon text-center">
+                                    <i class="fas fa-tv fa-7x text-primary mb-4"></i>
+                                    <h4 class="mb-3">T.V.</h4>
+                                    <p class="mb-4">A TV  is an electronic device used for receiving broadcast signals and displaying visual and audio and other media.</p>
+                                    <a href="{{url_for('main')}}" class="btn btn-primary px-4 py-2 rounded-pill">Get all Products</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 wow bounceInUp" data-wow-delay="0.1s">
+                        <div class="bg-light rounded service-item">
+                            <div class="service-content d-flex align-items-center justify-content-center p-4">
+                                <div class="service-content-icon text-center">
+                                    <i class="fas fa-wifi fa-7x text-primary mb-4"></i>
+                                    <h4 class="mb-3">Router</h4>
+                                    <p class="mb-4">A router is a device that directs data traffic between networks, typically connecting a local network to the internet.</p>
+                                    <a href="{{url_for('main')}}" class="btn btn-primary px-4 py-2 rounded-pill">Get all Products</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 wow bounceInUp" data-wow-delay="0.3s">
+                        <div class="bg-light rounded service-item">
+                            <div class="service-content d-flex align-items-center justify-content-center p-4">
+                                <div class="service-content-icon text-center">
+                                    <i class="fas fa-camera fa-7x text-primary mb-4"></i>
+                                    <h4 class="mb-3">Camera</h4>
+                                    <p class="mb-4">A camera is a device used to capture still images or videos by recording light through a lens on to a sensor or film.</p>
+                                    <a href="{{url_for('main')}}" class="btn btn-primary px-4 py-2 rounded-pill">Get all Products</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 wow bounceInUp" data-wow-delay="0.5s">
+                        <div class="bg-light rounded service-item">
+                            <div class="service-content d-flex align-items-center justify-content-center p-4">
+                                <div class="service-content-icon text-center">
+                                    <i class="fas fa-keyboard fa-7x text-primary mb-4"></i>
+                                    <h4 class="mb-3">Keyboard</h4>
+                                    <p class="mb-4">A keyboard is an input device with keys that allow users to type text, execute commands, and interact with computers or other devices.</p>
+                                    <a href="{{url_for('main')}}" class="btn btn-primary px-4 py-2 rounded-pill">Get all Products</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 wow bounceInUp" data-wow-delay="0.7s">
+                        <div class="bg-light rounded service-item">
+                            <div class="service-content d-flex align-items-center justify-content-center p-4">
+                                <div class="service-content-icon text-center">
+                                    <i class="fas fa-headphones fa-7x text-primary mb-4"></i>
+                                    <h4 class="mb-3">Headphones</h4>
+                                    <p class="mb-4">Headphones are audio devices worn over or in the ears to listen to sound from electronic devices without disturbing others.</p>
+                                    <a href="{{url_for('main')}}" class="btn btn-primary px-4 py-2 rounded-pill">Get all Products</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Service End -->
+
+        <!-- Menu Start -->
+        <div class="container-fluid menu bg-light py-6 my-6">
+            <div class="container">
+                <div class="text-center wow bounceInUp" data-wow-delay="0.1s">
+                    <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-3">Our products</small>
+                    <h1 class="display-5 mb-5">Most Popular products in the World</h1>
+                </div>
+                <div class="tab-class text-center">
+                    <ul class="nav nav-pills d-inline-flex justify-content-center mb-5 wow bounceInUp" data-wow-delay="0.1s">
+                        <li class="nav-item p-2">
+                            <a class="d-flex py-2 mx-2 border border-primary bg-white rounded-pill active" data-bs-toggle="pill" href="#tab-6">
+                                <span class="text-dark" style="width: 150px;">PRODUCTS</span>
+                            </a>
+                        </li>
+                        <li class="nav-item p-2">
+                            <a class="d-flex py-2 mx-2 border border-primary bg-white rounded-pill" data-bs-toggle="pill" href="#tab-7">
+                                <span class="text-dark" style="width: 150px;">ACCESSORY</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="tab-content">
+                        <div id="tab-6" class="tab-pane fade show p-0 active">
+                            <div class="row g-4">
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.1s">
+                                    <a href="{{ url_for('main', category="laptop") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/laptop.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Laptop</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A laptop is a portable personal computer with a built-in screen, keyboard, and battery, designed for mobile use.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.2s">
+                                    <a href="{{ url_for('main', category="mobile") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/mobile.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Mobile</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A mobile phone is a portable device used for communication, internet access, and a variety of multimedia functions.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.3s">
+                                    <a href="{{ url_for('main', category="tablet") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/tablet.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Tablet</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A tablet is a portable touchscreen device that combines the features of a smartphone and a laptop, used for browsing.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.4s">
+                                    <a href="{{ url_for('main', category="tv") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/tv.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>T.V</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A TV  is an electronic device used for receiving broadcast signals and displaying visual and audio and other media.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.5s">
+                                    <a href="{{ url_for('main', category="drone") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/drone.jpeg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Drone</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A drone is an that can be remotely controlled or autonomously fly to capture images, videos, or perform tasks.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.6s">
+                                    <a href="{{ url_for('main', category="camera") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/camera.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Camera</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A camera is a device used to capture still images or videos by recording light through a lens onto a sensor or film.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.7s">
+                                    <a href="{{ url_for('main', category="watch") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/watch.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Watch</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A watch is a portable timekeeping device worn on the wrist, features like date display, alarms, or fitness tracking.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.8s">
+                                    <a href="{{ url_for('main', category="speaker") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/speker.png" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Speaker</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A speaker is an audio device that converts electrical signals into sound, to listen to music, voice, or other audio content.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.8s">
+                                    <a href="{{ url_for('main', category="headphone") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/headphone.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Headphone</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">Headphones are audio devices worn over or in the ears to listen to sound from electronic devices without disturbing others.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.8s">
+                                    <a href="{{ url_for('main', category="monitor") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/monitor.png" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Monitor</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A PC monitor is a screen used to display visual output from a computer, allowing users to interact with the system and view content.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="tab-7" class="tab-pane fade show p-0">
+                            <div class="row g-4">
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.8s">
+                                    <a href="{{ url_for('main', category="graphic") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/graphic.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Graphis-card</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A graphics card (GPU) is a hardware component that processes and renders visual data, enabling high-quality graphics for computers.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.8s">
+                                    <a href="{{ url_for('main', category="cabinet") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/cabinate.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Cabinate</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A PC cabinet (or case) is the enclosure that houses and protects a computer's internal components, such as the motherboard.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.8s">
+                                    <a href="{{ url_for('main', category="keyboard") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/keyboard.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Keyboard</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A keyboard is an input device with keys that allow users to type text, execute commands, and interact with computers or other devices.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.8s">
+                                    <a href="{{ url_for('main', category="mouse") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/mouse.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Mouse</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A PC mouse is an input device that controls the on-screen pointer, allowing users to interact with a computer's graphical interface.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.8s">
+                                    <a href="{{ url_for('main', category="motherboard") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/motherboard.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Motherboard</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A motherboard is the main circuit board of a computer that connects and allows communication between the CPU, memory, storage.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.8s">
+                                    <a href="{{ url_for('main', category="wifi") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/wifi.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Wi-Fi</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A router is a device that directs data traffic between networks, typically connecting a local network to the internet.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.8s">
+                                    <a href="{{ url_for('main', category="ssd") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/ssd.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>SSD</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">An SSD (Solid State Drive) is a storage device that uses flash memory to store data, offering faster read and write speeds.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.8s">
+                                    <a href="{{ url_for('main', category="RAM") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/ram.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>RAM</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">RAM (Random Access Memory) is a computer's temporary memory that stores data and instructions actively used by the CPU and processing.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.8s">
+                                    <a href="{{ url_for('main', category="power") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/power.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Power-supply</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A PC power supply is a component that converts electrical power from an outlet into the correct voltage.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 wow bounceInUp" data-wow-delay="0.8s">
+                                    <a href="{{ url_for('main', category="processor") }}">
+                                    <div class="menu-item d-flex align-items-center">
+                                        <img class="menu-image" src="/static/image/processor.jpg" alt="">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <div class="menu-text-h d-flex justify-content-between border-bottom border-primary pb-2 mb-2">
+                                                <h4>Processor</h4>
+                                                <h4 class="text-primary">Best Deals</h4>
+                                            </div>
+                                            <p class="mb-0">A processor (CPU) is the central unit of a computer that performs calculations, executes instructions, and manages data flow between components.</p>
+                                        </div>
+                                    </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Menu End -->
+
+        <section class="help section wow bounceInUp" data-wow-delay="0.1s" id="help-center">
+            <div class="help_container grid">
+                <div class="help_content">
+                    <div class="help_detail">
+                        <h2 class="h_txt1">Need Help? Check Out Our Help Center.</h2>
+                        <p class="h_txt2">I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.</p>
+                        <a href="#help-center" class="h_btn">Go to Help Center</a>
+                    </div>
+                    <div class="h_image">
+                        <img src="../static/images/backimg1.png" alt="Help Center Image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+{% include "footer.html" %}
+
+<a href="#" class="btn btn-md-square btn-primary rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>   
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/static/lib/wow/wow.min.js"></script>
+<script src="/static/lib/easing/easing.min.js"></script>
+<script src="/static/lib/waypoints/waypoints.min.js"></script>
+<script src="/static/lib/counterup/counterup.min.js"></script>
+<script src="/static/lib/lightbox/js/lightbox.min.js"></script>
+<script src="/static/lib/owlcarousel/owl.carousel.min.js"></script>
+<script src="/static/js/main.js"></script>
+
+<script>
+    window.onload = function() {
+        var flashMessages = document.querySelector(".alert-container");
+        if (flashMessages) {
+            setTimeout(function() {
+                flashMessages.style.transition = "opacity 1s ease-out";
+                flashMessages.style.opacity = 0;
+                setTimeout(function() {
+                    flashMessages.style.display = "none";
+                }, 1000);
+            }, 3000);
+        }
+    }
+</script>
+
+</body>
+</html>

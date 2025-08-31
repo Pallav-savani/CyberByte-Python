@@ -1,0 +1,124 @@
+/* Global Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e6fffa; /* Soft light green background for a refreshing feel */
+    margin: 0;
+}
+
+/* Header and Navbar Styles */
+header {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); /* Stronger shadow for elegance */
+    background: linear-gradient(145deg, #2e7d32, #004d40); /* Emerald green gradient for header */
+}
+
+.navbar {
+    padding: 0.5rem 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-right: auto;
+    color: #fff;
+}
+
+.nav-link {
+    font-size: 1.2rem;
+    transition: color 0.3s, transform 0.3s;
+    color: #cfd8dc;
+}
+
+.nav-link:hover {
+    color: #ffdd57;
+}
+
+/* Scrollable Table Container */
+.table-responsive-scroll {
+    max-height: 400px; /* Set desired max height */
+    overflow-y: auto;
+    overflow-x: auto; /* Enable horizontal scroll for mobile devices */
+    margin-bottom: 120px;
+}
+
+/* Scrollbar Styles */
+.table-responsive-scroll::-webkit-scrollbar {
+    width: 5px; /* Width for vertical scrollbar */
+    height: 5px; /* Height for horizontal scrollbar */
+}
+
+.table-responsive-scroll::-webkit-scrollbar-thumb {
+    background-color: linear-gradient(145deg, #03a10b, #005244);
+    background-color: #6c757d;
+    border-radius: 3px;
+}
+
+.table-responsive-scroll::-webkit-scrollbar-track {
+    background-color: #cfd8dc;
+}
+
+/* Table Styles */
+.table {
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    transform-style: preserve-3d;
+    transition: transform 0.5s;
+}
+
+.table:hover {
+    transform: rotateY(5deg); /* Slight 3D rotation effect */
+}
+
+.table th, .table td {
+    text-align: center;
+    padding: 1rem;
+}
+
+.table th {
+    background: linear-gradient(145deg, #004d40, #2e7d32);
+    color: #ffffff;
+    border-bottom: 3px solid #ffdd57; /* Golden border for header */
+}
+
+/* Footer Styles */
+footer {
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    background: linear-gradient(145deg, #1b5e20, #2e7d32); /* Darker emerald gradient for footer */
+    color: #ffffff; /* Ensure footer text is white */
+    padding: 10px 0; /* Padding for the footer */
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.3);
+    font-size: 0.9rem; /* Standard font size for footer */
+}
+footer p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0 !important;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+
+    .nav-link {
+        font-size: 1rem;
+    }
+    
+    .navbar-collapse {
+        width: 100%;
+    }
+
+    .table th, .table td {
+        font-size: 0.9rem;
+    }
+
+    .table-responsive-scroll{
+        max-height: 460px;
+    }
+}

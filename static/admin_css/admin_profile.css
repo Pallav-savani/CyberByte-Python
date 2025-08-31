@@ -1,0 +1,140 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #2c3e50, #4a90e2); /* Dark blue to soft sky blue gradient */
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    position: fixed; /* Fixed header position */
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); /* Subtle shadow for elegance */
+    background: linear-gradient(145deg, #3b4f74, #5f6c89); /* Soft blue gradient */
+    padding: 0.7rem 2rem; /* Larger padding for a spacious look */
+}
+
+.navbar {
+    padding: 0.7rem 2rem;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand {
+    font-size: 2.2rem; /* Larger brand text */
+    font-weight: bold;
+    margin-right: auto;
+    color: #fff; /* White for the brand */
+}
+
+.nav-link {
+    font-size: 1.1rem; /* Larger link size */
+    transition: color 0.3s, transform 0.3s;
+    color: #d0e1f9; /* Light bluish-gray color for links */
+}
+
+.nav-link:hover {
+    color: #ffdd57; /* Warm golden color on hover */
+}
+
+footer {
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    background: linear-gradient(145deg, #35424a, #6a7d8f); /* Soft gradient for footer */
+    color: #f1f1f1; /* Light footer text */
+    padding: 14px 0;
+    box-shadow: 0 -3px 15px rgba(0, 0, 0, 0.4);
+    font-size: 1rem;
+    text-align: center;
+}
+
+.main-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    background: linear-gradient(145deg, #6a7d8f, #35424a); /* Balanced gradient */
+}
+
+.container {
+    margin-top: 120px; /* Space for the fixed header */
+    width: 80%;
+    max-width: 1200px;
+    background: linear-gradient(145deg, #3b4f74, #5f6c89); /* Subtle blue gradient */
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); /* Subtle shadow for depth */
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    transition: all 0.3s ease;
+}
+
+.profile-info {
+    width: 45%;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2); /* Lighter shadow for elegance */
+    background: #1f2b3d; /* Rich blue background for profile section */
+}
+
+.profile-info h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #ffdd57; /* Soft gold for titles */
+}
+
+.profile-info p {
+    font-size: 18px;
+    margin: 10px 0;
+    color: #d0e1f9; /* Light blue-gray text */
+}
+
+.profile-info .profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    margin: 0 auto;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    background-color: #34495e; /* Optional: background color in case there's no image */
+}
+
+.profile-info .profile-pic img { /* Style for icon */
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .profile-info, .profile-edit {
+        width: 85%;
+        margin-bottom: 20px;
+    }
+
+    .navbar-brand {
+        font-size: 1.8rem; /* Slightly smaller brand size for mobile */
+    }
+
+    .nav-link {
+        font-size: 1.1rem; /* Smaller link size for mobile */
+    }
+
+    .navbar-collapse {
+        width: 100%; /* Ensure navbar links stack in one line for mobile */
+    }
+}

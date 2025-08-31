@@ -1,0 +1,312 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    background: #FFFCF8;
+    color: #fff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, .h1, .h2, .h3 {
+    font-weight: 400 !important;
+    font-family: 'Playball', cursive !important;
+}
+h4, h5, h6, .h4, .h5, .h6 {
+    font-weight: 600 !important;
+    font-family: 'Open Sans', sans-serif !important;
+}
+
+/*** Navbar Start ***/
+.nav-bar {
+    background: var(--bs-light);
+    border-bottom: 1px solid rgba(0, 0, 0, .05);
+}
+
+.navbar .navbar-nav .nav-link {
+    padding: 10px 12px;
+    font-weight: 600;
+    font-size: 17px;
+    transition: .5s;
+}
+
+.navbar-expand-lg #navbarCollapse .navbar-nav{
+    position: relative;
+    width: 100% !important;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active {
+    color: var(--bs-primary) !important;
+}
+
+.navbar .dropdown-toggle::after {
+    border: none;
+    content: "\f107";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 700;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+@media screen and (min-width: 1200px) {
+    .navbar .nav-item .dropdown-menu {
+        display: block;
+        visibility: hidden;
+        top: 100%;
+        transform: rotateX(-75deg);
+        transform-origin: 0% 0%;
+        transition: .5s;
+        opacity: 0;
+    }
+    
+    .navbar .nav-item:hover .dropdown-menu {
+        transform: rotateX(0deg);
+        visibility: visible;
+        opacity: 1;
+    }
+}
+
+.dropdown .dropdown-menu a:hover {
+    background: var(--bs-primary);
+    color: var(--bs-white);
+}
+
+#searchModal .modal-content {
+    background-color: rgba(255, 255, 255, .95);
+}
+/*** Navbar End ***/
+
+
+.dropdown-menu {
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    border-radius: 10px;
+}
+.dropdown-item {
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+.dropdown-item:hover {
+    background-color: #ff5722;
+}
+ /* Flex container for heading and dropdown */
+ .heading-dropdown-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+ 
+.cart-number{
+    position: relative; 
+    width: 22px;
+    height: 22px;
+    font-size: 16px;
+    background-color: var(--bs-dark);
+    color: var(--bs-primary) !important;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+.dot{
+    position: relative;
+    width: 105px;
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+} 
+
+.order{
+    position: relative;
+    width: 100%;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+.order_container{
+    position: relative;
+    max-width: 100% !important;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    padding: 10px;
+}
+.order_container h2{
+    margin-bottom: 20px;
+}
+.underDesc{
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+}
+
+ul {
+    list-style: none;
+}
+
+.order-list{
+    position: relative;
+    width: 100%;
+    padding: 0;
+}
+.order-item{
+    position: relative;
+    width: 100%;
+    height: 230px;
+    padding: 10px;
+    box-shadow: 5px 5px 10px #b0b0b0,
+                -5px -5px 10px #ffffff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.order-image{
+    position: relative;
+    width: 20%;
+    height: 100%;
+    padding: 10px;
+    border-right: 1px solid #aaa;
+    overflow: hidden;
+}
+.order-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.order-details{
+    position: relative;
+    width: 65%;
+    height: 100%;
+    padding: 20px;
+    border-right: 1px solid #aaa;
+    overflow: hidden;
+}
+.order-details p,
+.order_p p{
+    margin: 0;
+    color: var(--bs-dark);
+}
+.order-details b{
+    color: var(--bs-green);
+}
+
+.order-details dl .order_p{
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.order-actions{
+    position: relative;
+    width: 15%;
+    height: 100%;
+    padding: 10px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+.showBTN{
+    position: relative;
+    width: 122px;
+}
+
+.noOrder,
+.no-m-Order{
+    position: relative;
+    width: 100%;
+    text-align: center;
+    transition: all 0.3s ease;
+    background: var(--bs-black-01);
+    box-shadow: 5px 5px 10px #b0b0b0,
+                -5px -5px 10px #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    color: var(--bs-dark);
+    font-weight: 600;
+    font-size: 18.5px;
+}
+
+.my-6{
+    margin-top: 5rem;
+}
+.py-6 {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+@media screen and (max-width:560px) {
+    .order_container{
+        padding: 10px;
+    }
+    .order-item{
+        width: 100%;
+        flex-direction: column;
+        height: max-content;
+        align-items: flex-start;
+    }
+    .order-image{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        border: none;
+    }
+    .order-image img{
+        width: 30%;
+    }
+    .order-details{
+        width: 100%;
+        padding: 20px 0 0 0;
+        margin: 10px 0 0 0;
+        border-right: none;
+        border-top: 1px solid #aaa;
+    }
+    .order_p{
+        flex-direction: column;
+    }
+    .order-actions{
+        width: 100%;
+        flex-direction: row;
+        column-gap: 20px;
+        justify-content: flex-start;
+        padding: 0;
+    }
+}
+
+@media screen and (min-width:768px) {
+    .order_container{
+        padding: 20px;
+    }
+}
+
+@media screen and (min-width:992px) {
+    .order_container{
+        padding: 30px;
+    }
+}

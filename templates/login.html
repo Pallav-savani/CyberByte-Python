@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberByte - Login</title>
+    <link rel="shortcut icon" href="{{ url_for('static', filename='images/cyberbyte.png') }}" type="image/x-icon">
+    <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+
+{% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+        <div class="login-f-m-con" id="flash-messages">
+            <h6 class="login-flash-m {{ messages[-1][0] }}">{{ messages[-1][1] }}</h6>
+        </div>
+    {% endif %}
+{% endwith %}
+
+    <div class="big-dot"></div>
+    <div class="big-dot1"></div>
+    <div class="small-dot"></div>
+    <div class="small-dot1"></div>
+    
+    <div class="wrapper">
+        <div class="login-box">
+            <form action="{{ url_for('login') }}" method="POST">
+                <h2>Login</h2>
+
+                <div class="input-box">
+                    <span class="icon">
+                        <i class="ri-mail-fill"></i>
+                    </span>
+                    <input type="email" name="email" required autocomplete="off">
+                    <label>Email</label>
+                </div>
+
+                <div class="input-box">
+                    <span class="icon">
+                        <i class="ri-lock-fill"></i>
+                    </span>
+                    <input type="password" name="password" required autocomplete="off">
+                    <label>Password</label>
+                </div>
+
+                <a href="{{ url_for('terms') }}" class="check">
+                    <input type="checkbox" required>
+                    <label for="">I agree to the Terms & Conditions.</label>
+                </a>
+
+                <button type="submit" name="login">Login</button>
+
+                <div class="register-link">
+                    <p>Don't have an account? <a href="{{ url_for('signup') }}">Register</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+        });
+    </script>
+
+    <script>
+        window.onload = function() {
+            var flashMessages = document.getElementById("flash-messages");
+            if (flashMessages) {
+                setTimeout(function() {
+                    flashMessages.style.transition = "opacity 1s ease-out"; 
+                    flashMessages.style.opacity = 0; 
+                    setTimeout(function() {
+                        flashMessages.style.display = "none"; 
+                    }, 1000); 
+                }, 3000); 
+            }
+        }
+    </script>
+</body>
+</html>
